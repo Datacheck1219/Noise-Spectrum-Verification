@@ -2,7 +2,7 @@
 Data file: SyStem.csv
 MD5: 8c6fa3990e959880a4550d599881467d
 
-File name:device.csv
+Data file: device.csv
 MD5: 39a9a473579b7e434d612f36df344ea7
 
 Instrument information	Description
